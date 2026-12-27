@@ -20,6 +20,7 @@
   display: inline-block;
   margin-bottom: 18px;
   color: var(--color-accent-light);
+  font-family: var(--font-body);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -41,6 +42,7 @@
 .projects-heading p {
   max-width: 540px;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 15px;
   line-height: 1.8;
 }
@@ -98,26 +100,26 @@
   margin-bottom: 0;
 }
 
-/* PROJECT COLOURS */
+/* PROJECT BRAND COLOURS */
 
 .scoot-theme {
-  background: #252b35;
+  background: #263B56;
   color: #ffffff;
 }
 
 .herly-theme {
-  background: #e9dff0;
-  color: #261b30;
+  background: #E9E8E2;
+  color: #263B56;
 }
 
 .xevrali-theme {
-  background: #dce8df;
-  color: #172b20;
+  background: #8499AC;
+  color: #17283A;
 }
 
 .cartwhapp-theme {
-  background: #e8e1d8;
-  color: #29231d;
+  background: #D9D9D1;
+  color: #263B56;
 }
 
 /* PROJECT TEXT COLOURS */
@@ -322,6 +324,7 @@
 
 .project-showcase-description p {
   max-width: 500px;
+  font-family: var(--font-body);
   font-size: 13px;
   line-height: 1.8;
   opacity: 0.85;
@@ -393,6 +396,7 @@
   border: 1px solid var(--color-accent-light);
   border-radius: 5px;
   color: var(--color-text);
+  font-family: var(--font-body);
   font-size: 13px;
   font-weight: 600;
   text-decoration: none;

@@ -1,13 +1,21 @@
+
+/* ========================================
+   SERVICES SECTION
+======================================== */
+
 .services-section {
   padding: 130px 6%;
   background: var(--color-bg);
   color: var(--color-text);
+  transition: background 0.3s ease, color 0.3s ease;
 }
 
 .services-container {
   max-width: 1400px;
   margin: 0 auto;
 }
+
+/* SECTION HEADING */
 
 .services-heading {
   max-width: 850px;
@@ -18,6 +26,7 @@
 .service-number,
 .service-offerings-label,
 .service-bottom > span {
+  font-family: var(--font-body);
   font-size: 11px;
   letter-spacing: 0.14em;
   font-weight: 600;
@@ -31,6 +40,7 @@
   line-height: 0.95;
   letter-spacing: -0.055em;
   text-transform: uppercase;
+  color: var(--color-text);
 }
 
 .services-heading h2 span {
@@ -40,9 +50,12 @@
 .services-heading > p {
   max-width: 540px;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.8;
 }
+
+/* SERVICES LIST */
 
 .services-list {
   border-top: 1px solid var(--color-border);
@@ -59,6 +72,8 @@
   padding-right: 14px;
 }
 
+/* SERVICE TOPLINE */
+
 .service-topline {
   display: flex;
   justify-content: space-between;
@@ -74,13 +89,19 @@
   border: 1px solid var(--color-border);
   border-radius: 50%;
   color: var(--color-accent);
-  transition: background 0.3s ease, color 0.3s ease;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .service-item:hover .service-icon {
   background: var(--color-accent);
+  border-color: var(--color-accent);
   color: var(--color-bg);
 }
+
+/* SERVICE CONTENT */
 
 .service-content {
   display: grid;
@@ -91,6 +112,8 @@
 
 .service-main h3 {
   margin: 0 0 22px;
+  color: var(--color-text);
+  font-family: var(--font-heading);
   font-size: clamp(2rem, 4vw, 3.7rem);
   line-height: 1.05;
   letter-spacing: -0.045em;
@@ -100,9 +123,12 @@
   max-width: 570px;
   margin: 0;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 15px;
   line-height: 1.9;
 }
+
+/* SERVICE OFFERINGS */
 
 .service-offerings-label {
   display: block;
@@ -122,6 +148,7 @@
   position: relative;
   padding-left: 17px;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 13px;
   line-height: 1.6;
 }
@@ -134,8 +161,10 @@
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: var(--color-accent);
+  background: var(--color-accent-light);
 }
+
+/* SERVICE BOTTOM */
 
 .service-bottom {
   display: flex;
@@ -152,17 +181,31 @@
   border: 1px solid var(--color-border);
   border-radius: 50%;
   color: var(--color-text);
-  transition: transform 0.3s ease, background 0.3s ease,
-    color 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .service-bottom a:hover {
   transform: rotate(45deg);
   background: var(--color-accent);
+  border-color: var(--color-accent);
   color: var(--color-bg);
 }
 
-/* Tablet */
+/* KEYBOARD INTERACTION */
+
+.service-bottom a:focus-visible {
+  outline: 2px solid var(--color-accent-light);
+  outline-offset: 4px;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
 @media (max-width: 900px) {
   .services-section {
     padding: 100px 5%;
@@ -182,7 +225,10 @@
   }
 }
 
-/* Mobile */
+/* ========================================
+   MOBILE
+======================================== */
+
 @media (max-width: 600px) {
   .services-section {
     padding: 80px 6%;
@@ -240,6 +286,10 @@
     font-size: 9px;
   }
 }
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
 
 @media (prefers-reduced-motion: reduce) {
   .service-item,

@@ -1,8 +1,13 @@
 
+/* ========================================
+   ABOUT SECTION
+======================================== */
+
 .about-section {
   position: relative;
   padding: 120px 0;
   overflow: hidden;
+  background: var(--color-bg);
 }
 
 .about-container {
@@ -18,14 +23,23 @@
   max-width: 680px;
 }
 
+/* ========================================
+   SECTION EYEBROW
+======================================== */
+
 .about-eyebrow {
   display: inline-block;
   margin-bottom: 30px;
-  color: var(--color-accent);
+  color: var(--color-accent-light);
+  font-family: var(--font-body);
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.16em;
 }
+
+/* ========================================
+   ABOUT HEADING
+======================================== */
 
 .about-headline {
   max-width: 680px;
@@ -43,6 +57,10 @@
   color: var(--color-muted);
 }
 
+/* ========================================
+   ANIMATED PROFESSIONAL ROLE
+======================================== */
+
 .about-role {
   display: flex;
   align-items: center;
@@ -55,6 +73,7 @@
   flex-shrink: 0;
   white-space: nowrap;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.15em;
@@ -66,7 +85,8 @@
   min-height: 30px;
   overflow: visible;
   white-space: nowrap;
-  color: #8b2635;
+  color: var(--color-accent-light);
+  font-family: var(--font-heading);
   font-size: 1.1rem;
   font-weight: 600;
 }
@@ -74,7 +94,7 @@
 .typing-cursor {
   display: inline-block;
   margin-left: 2px;
-  color: #8b2635;
+  color: var(--color-accent-light);
   font-weight: 400;
   animation: typing-blink 0.75s step-end infinite;
 }
@@ -85,13 +105,22 @@
   }
 }
 
+/* ========================================
+   ABOUT DESCRIPTION
+======================================== */
+
 .about-description {
   max-width: 570px;
   margin: 24px 0 0;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.9;
 }
+
+/* ========================================
+   ABOUT ACTION BUTTONS
+======================================== */
 
 .about-actions {
   display: flex;
@@ -110,7 +139,9 @@
   padding: 0 19px;
   border: 1px solid var(--color-border);
   border-radius: 4px;
+  background: transparent;
   color: var(--color-text);
+  font-family: var(--font-body);
   font-size: 0.85rem;
   font-weight: 600;
   text-decoration: none;
@@ -125,21 +156,36 @@
   transform: translateY(-3px);
 }
 
+/* PRIMARY BUTTON */
+
 .about-button-primary {
   border-color: var(--color-accent);
   background: var(--color-accent);
-  color: #fff;
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .about-button-primary {
+  color: #17283A;
+}
+
+:root[data-theme="light"] .about-button-primary {
+  color: #ffffff;
 }
 
 .about-button-primary:hover {
   border-color: var(--color-accent-light);
   background: var(--color-accent-light);
+  color: #17283A;
 }
 
+/* SECONDARY BUTTON */
+
 .about-button-secondary:hover {
-  border-color: var(--color-accent);
-  color: var(--color-accent);
+  border-color: var(--color-accent-light);
+  color: var(--color-accent-light);
 }
+
+/* TEXT BUTTON */
 
 .about-button-text {
   padding: 0 8px;
@@ -148,8 +194,12 @@
 }
 
 .about-button-text:hover {
-  color: var(--color-accent);
+  color: var(--color-accent-light);
 }
+
+/* ========================================
+   PORTRAIT AND VISUAL
+======================================== */
 
 .about-visual {
   position: relative;
@@ -165,7 +215,8 @@
   aspect-ratio: 0.88;
   overflow: hidden;
   border-radius: 220px 220px 8px 8px;
-  background: var(--color-border);
+  background: var(--color-surface-light);
+  border: 1px solid var(--color-border);
 }
 
 .about-portrait {
@@ -181,6 +232,10 @@
   transform: scale(1.04);
 }
 
+/* ========================================
+   FLOATING PROFILE CARD
+======================================== */
+
 .about-profile-card {
   position: absolute;
   bottom: 20px;
@@ -192,7 +247,7 @@
   padding: 18px 22px;
   border: 1px solid var(--color-border);
   border-radius: 6px;
-  background: var(--color-bg);
+  background: var(--color-surface);
   box-shadow: 0 15px 45px rgb(0 0 0 / 12%);
 }
 
@@ -204,7 +259,15 @@
   flex-shrink: 0;
   border-radius: 50%;
   background: var(--color-accent);
-  color: #fff;
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .about-profile-icon {
+  color: #17283A;
+}
+
+:root[data-theme="light"] .about-profile-icon {
+  color: #ffffff;
 }
 
 .about-profile-card div:last-child {
@@ -215,6 +278,7 @@
 
 .about-profile-card span {
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 0.62rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -225,26 +289,35 @@
   align-items: center;
   gap: 5px;
   color: var(--color-text);
+  font-family: var(--font-body);
   font-size: 0.9rem;
   font-weight: 600;
   text-decoration: none;
+  transition: color 0.25s ease;
 }
 
 .about-profile-card a:hover {
-  color: var(--color-accent);
+  color: var(--color-accent-light);
 }
+
+/* ========================================
+   IMAGE CAPTION
+======================================== */
 
 .about-image-caption {
   position: absolute;
   right: 0;
   bottom: 0;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 0.65rem;
   font-weight: 700;
   letter-spacing: 0.18em;
 }
 
-/* Tablet */
+/* ========================================
+   TABLET
+======================================== */
 
 @media (max-width: 900px) {
   .about-container {
@@ -261,7 +334,9 @@
   }
 }
 
-/* Mobile */
+/* ========================================
+   MOBILE
+======================================== */
 
 @media (max-width: 680px) {
   .about-section {
@@ -326,7 +401,9 @@
   }
 }
 
-/* Small mobile screens */
+/* ========================================
+   SMALL MOBILE SCREENS
+======================================== */
 
 @media (max-width: 380px) {
   .about-container {
@@ -356,7 +433,9 @@
   }
 }
 
-/* Reduced motion accessibility */
+/* ========================================
+   REDUCED MOTION ACCESSIBILITY
+======================================== */
 
 @media (prefers-reduced-motion: reduce) {
   .about-button,
@@ -365,11 +444,4 @@
     transition: none;
     animation: none;
   }
-}
-
-/* Force the typewriter text and cursor to remain burgundy */
-.about-role-slider,
-.about-role-slider span,
-.about-role-slider .typing-cursor {
-  color: #8b2635 !important;
 }

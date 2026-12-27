@@ -21,6 +21,7 @@
   display: inline-block;
   margin-bottom: 18px;
   color: var(--color-accent-light);
+  font-family: var(--font-body);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 2.5px;
@@ -30,19 +31,20 @@
   margin: 0;
   font-family: var(--font-heading);
   font-size: clamp(3rem, 7vw, 6.5rem);
-  font-weight: 800;
-  line-height: 0.95;
-  letter-spacing: -0.07em;
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.065em;
 }
 
 .contact-info-heading h2 span {
-  color: var(--color-accent);
+  color: var(--color-accent-light);
 }
 
 .contact-info-heading > p {
   max-width: 470px;
   margin-top: 24px;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.8;
 }
@@ -67,12 +69,20 @@
   transition:
     border-color 0.3s ease,
     background 0.3s ease,
-    box-shadow 0.3s ease;
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
 }
 
 .contact-info-card:hover {
-  border-color: var(--color-accent);
-  box-shadow: 0 16px 40px rgba(139, 38, 53, 0.1);
+  border-color: var(--color-accent-light);
+  background: var(--color-surface-light);
+  box-shadow: 0 16px 40px rgba(38, 59, 86, 0.1);
+}
+
+.contact-info-card:focus-visible,
+.contact-social-card:focus-visible {
+  outline: 2px solid var(--color-accent-light);
+  outline-offset: 4px;
 }
 
 .contact-info-card-top {
@@ -87,6 +97,7 @@
   display: grid;
   place-items: center;
   background: var(--color-surface-light);
+  border: 1px solid var(--color-border);
   border-radius: 12px;
   color: var(--color-accent-light);
 }
@@ -111,6 +122,7 @@
   display: block;
   margin-bottom: 10px;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 1px;
@@ -121,13 +133,15 @@
   margin: 0;
   font-family: var(--font-heading);
   font-size: clamp(1.1rem, 1.6vw, 1.45rem);
-  font-weight: 700;
+  font-weight: 600;
+  line-height: 1.4;
   overflow-wrap: anywhere;
 }
 
 .contact-info-card-content p {
   margin: 12px 0 0;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 0.85rem;
   line-height: 1.7;
 }
@@ -138,6 +152,7 @@
   gap: 8px;
   margin-top: 25px;
   color: var(--color-accent-light);
+  font-family: var(--font-body);
   font-size: 0.82rem;
   font-weight: 700;
 }
@@ -158,7 +173,7 @@
   margin: 0;
   font-family: var(--font-heading);
   font-size: clamp(1.8rem, 4vw, 3.2rem);
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.05em;
 }
 
@@ -166,6 +181,7 @@
   max-width: 350px;
   margin: 0;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 0.9rem;
   line-height: 1.8;
 }
@@ -190,11 +206,12 @@
   text-decoration: none;
   transition:
     border-color 0.3s ease,
-    background 0.3s ease;
+    background 0.3s ease,
+    transform 0.3s ease;
 }
 
 .contact-social-card:hover {
-  border-color: var(--color-accent);
+  border-color: var(--color-accent-light);
   background: var(--color-surface-light);
 }
 
@@ -212,13 +229,14 @@
   margin: 0 0 5px;
   font-family: var(--font-heading);
   font-size: 0.9rem;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .contact-social-card span {
   display: block;
   overflow: hidden;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 0.72rem;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -305,5 +323,14 @@
 @media (max-width: 360px) {
   .contact-social-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-info-card,
+  .contact-info-arrow,
+  .contact-social-card,
+  .contact-social-arrow {
+    transition: none;
   }
 }

@@ -15,8 +15,11 @@
 .explore-projects-eyebrow {
   margin: 0 0 24px;
   color: var(--color-muted);
-  font-size: 14px;
-  letter-spacing: 0.02em;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  line-height: 1.7;
 }
 
 .explore-projects-link-wrap {
@@ -30,12 +33,12 @@
   gap: 20px;
   width: 100%;
   color: var(--color-text);
-  text-decoration: none;
   font-family: var(--font-heading);
   font-size: clamp(4rem, 15vw, 13rem);
-  font-weight: 800;
+  font-weight: 700;
   line-height: 0.9;
-  letter-spacing: -0.09em;
+  letter-spacing: -0.085em;
+  text-decoration: none;
   transition: color 0.35s ease;
 }
 
@@ -54,7 +57,7 @@
   height: clamp(48px, 7vw, 88px);
   border: 1px solid var(--color-border);
   border-radius: 50%;
-  color: var(--color-accent);
+  color: var(--color-accent-light);
   transition:
     background 0.35s ease,
     color 0.35s ease,
@@ -63,7 +66,7 @@
 }
 
 .explore-projects-link:hover > span:first-child {
-  color: var(--color-accent);
+  color: var(--color-accent-light);
   transform: translateX(12px);
 }
 
@@ -74,13 +77,19 @@
   transform: rotate(45deg);
 }
 
+.explore-projects-link:focus-visible {
+  outline: 2px solid var(--color-accent-light);
+  outline-offset: 8px;
+  border-radius: 4px;
+}
+
 @media (max-width: 768px) {
   .explore-projects {
     padding: 85px 6%;
   }
 
   .explore-projects-eyebrow {
-    font-size: 13px;
+    font-size: 0.78rem;
     margin-bottom: 20px;
   }
 
@@ -108,5 +117,13 @@
   .explore-projects-icon {
     width: 40px;
     height: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .explore-projects-link,
+  .explore-projects-link > span:first-child,
+  .explore-projects-icon {
+    transition: none;
   }
 }

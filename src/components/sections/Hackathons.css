@@ -16,28 +16,32 @@
 }
 
 .hackathons-eyebrow {
+  font-family: var(--font-body);
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.14em;
-  color: var(--color-muted);
+  color: var(--color-accent-light);
 }
 
 .hackathons-heading h2 {
   margin: 28px 0;
   font-family: var(--font-heading);
   font-size: clamp(3.5rem, 8vw, 7.5rem);
-  line-height: 0.95;
-  letter-spacing: -0.055em;
+  font-weight: 600;
+  line-height: 0.98;
+  letter-spacing: -0.06em;
   text-transform: uppercase;
 }
 
 .hackathons-heading h2 span {
-  color: var(--color-accent);
+  color: var(--color-accent-light);
 }
 
 .hackathons-heading > p {
   max-width: 540px;
+  margin: 0;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.8;
 }
@@ -53,20 +57,24 @@
   align-items: center;
   padding: 45px 10px;
   border-bottom: 1px solid var(--color-border);
-  transition: background 0.35s ease, padding 0.35s ease;
+  transition:
+    background 0.35s ease,
+    padding 0.35s ease;
 }
 
 .hackathon-card:hover {
   padding-left: 22px;
   padding-right: 22px;
-  background: var(--color-surface, transparent);
+  background: var(--color-surface);
 }
 
 .hackathon-number {
   align-self: start;
   padding-top: 5px;
-  color: var(--color-muted);
+  color: var(--color-accent-light);
+  font-family: var(--font-body);
   font-size: 12px;
+  font-weight: 600;
   letter-spacing: 0.12em;
 }
 
@@ -77,7 +85,8 @@
 .hackathon-category {
   display: block;
   margin-bottom: 14px;
-  color: var(--color-accent);
+  color: var(--color-accent-light);
+  font-family: var(--font-body);
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.13em;
@@ -86,15 +95,18 @@
 
 .hackathon-main h3 {
   margin: 0 0 10px;
+  font-family: var(--font-heading);
   font-size: clamp(1.8rem, 3.5vw, 3rem);
-  line-height: 1.05;
+  font-weight: 600;
+  line-height: 1.08;
   letter-spacing: -0.045em;
 }
 
 .hackathon-main h4 {
   margin: 0 0 16px;
-  color: var(--color-muted);
-  font-size: 15px;
+  color: var(--color-accent-light);
+  font-family: var(--font-body);
+  font-size: 14px;
   font-weight: 500;
 }
 
@@ -102,8 +114,9 @@
   max-width: 680px;
   margin: 0;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 14px;
-  line-height: 1.85;
+  line-height: 1.9;
 }
 
 .hackathon-tags {
@@ -118,7 +131,16 @@
   border: 1px solid var(--color-border);
   border-radius: 30px;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 10px;
+  line-height: 1.5;
+  transition:
+    border-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.hackathon-card:hover .hackathon-tags span {
+  border-color: var(--color-accent-light);
 }
 
 .hackathon-recognition {
@@ -126,6 +148,11 @@
   align-items: center;
   gap: 10px;
   color: var(--color-muted);
+  font-family: var(--font-body);
+}
+
+.hackathon-recognition svg {
+  flex-shrink: 0;
 }
 
 .hackathon-recognition span {
@@ -134,7 +161,7 @@
 }
 
 .hackathon-recognition.is-award {
-  color: var(--color-accent);
+  color: var(--color-accent-light);
 }
 
 .hackathon-arrow {
@@ -148,16 +175,19 @@
   transition:
     transform 0.3s ease,
     background 0.3s ease,
+    border-color 0.3s ease,
     color 0.3s ease;
 }
 
 .hackathon-card:hover .hackathon-arrow {
   transform: rotate(45deg);
   background: var(--color-accent);
+  border-color: var(--color-accent);
   color: var(--color-bg);
 }
 
 /* Tablet */
+
 @media (max-width: 900px) {
   .hackathons-section {
     padding: 100px 5%;
@@ -175,6 +205,7 @@
 }
 
 /* Mobile */
+
 @media (max-width: 600px) {
   .hackathons-section {
     padding: 80px 6%;
@@ -227,7 +258,8 @@
 
 @media (prefers-reduced-motion: reduce) {
   .hackathon-card,
-  .hackathon-arrow {
+  .hackathon-arrow,
+  .hackathon-tags span {
     transition: none;
   }
 }

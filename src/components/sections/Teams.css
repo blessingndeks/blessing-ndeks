@@ -1,8 +1,12 @@
 
+/* ========================================
+   TEAMS & COMPANIES
+======================================== */
+
 .teams-section {
   padding: 130px 6%;
-  background: var(--color-bg);
-  color: var(--color-text);
+  background: var(--bg-primary);
+  color: var(--text-primary);
 }
 
 .teams-container {
@@ -10,37 +14,48 @@
   margin: 0 auto;
 }
 
+/* ========================================
+   SECTION HEADING
+======================================== */
+
 .teams-heading {
   max-width: 850px;
   margin-bottom: 85px;
 }
 
 .teams-eyebrow {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  color: var(--color-muted);
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
 }
 
 .teams-heading h2 {
   margin: 28px 0;
   font-family: var(--font-heading);
   font-size: clamp(3.5rem, 8vw, 7.5rem);
+  font-weight: 600;
   line-height: 0.95;
-  letter-spacing: -0.055em;
+  letter-spacing: -0.065em;
   text-transform: uppercase;
 }
 
 .teams-heading h2 span {
-  color: var(--color-accent);
+  color: var(--accent-light);
 }
 
 .teams-heading > p {
   max-width: 540px;
-  color: var(--color-muted);
-  font-size: 16px;
-  line-height: 1.8;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.9;
 }
+
+/* ========================================
+   ORGANISATION GRID
+======================================== */
 
 .teams-grid {
   display: grid;
@@ -54,8 +69,9 @@
   flex-direction: column;
   justify-content: space-between;
   padding: 32px;
-  border: 1px solid var(--color-border);
-  background: transparent;
+  border: 1px solid var(--border-color);
+  border-radius: 3px;
+  background: var(--bg-secondary);
   transition:
     background 0.35s ease,
     border-color 0.35s ease,
@@ -63,8 +79,8 @@
 }
 
 .team-card:hover {
-  background: var(--color-surface, var(--color-bg));
-  border-color: var(--color-accent);
+  border-color: var(--accent-light);
+  background: var(--surface);
   transform: translateY(-5px);
 }
 
@@ -77,10 +93,11 @@
 
 .team-card-top > span:first-child,
 .team-card-bottom > span {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  color: var(--color-muted);
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
 }
 
 .team-card-icon {
@@ -88,10 +105,24 @@
   height: 48px;
   display: grid;
   place-items: center;
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--border-color);
   border-radius: 50%;
-  color: var(--color-accent);
+  color: var(--accent-light);
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease;
 }
+
+.team-card:hover .team-card-icon {
+  border-color: var(--accent-light);
+  background: var(--accent-light);
+  color: var(--bg-primary);
+}
+
+/* ========================================
+   CARD CONTENT
+======================================== */
 
 .team-card-content {
   padding: 55px 0;
@@ -100,24 +131,34 @@
 .team-card-location {
   display: block;
   margin-bottom: 16px;
-  color: var(--color-muted);
-  font-size: 12px;
+  color: var(--accent-light);
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
 }
 
 .team-card-content h3 {
   margin: 0 0 20px;
+  font-family: var(--font-heading);
   font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 600;
   line-height: 1;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.055em;
 }
 
 .team-card-content > p {
   max-width: 480px;
   margin: 0;
-  color: var(--color-muted);
-  font-size: 14px;
-  line-height: 1.9;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 1.95;
 }
+
+/* ========================================
+   ROLES
+======================================== */
 
 .team-card-roles {
   display: flex;
@@ -129,27 +170,54 @@
 .team-roles-label {
   flex-basis: 100%;
   margin-bottom: 4px;
-  color: var(--color-muted);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.13em;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
 }
 
 .team-role {
   padding: 9px 13px;
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--border-color);
   border-radius: 30px;
-  color: var(--color-text);
-  font-size: 11px;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 10px;
+  line-height: 1.5;
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease;
 }
+
+.team-role:hover {
+  border-color: var(--accent-light);
+  background: color-mix(in srgb, var(--accent-light) 12%, transparent);
+}
+
+/* ========================================
+   CARD FOOTER
+======================================== */
 
 .team-card-bottom {
   padding-top: 20px;
-  border-top: 1px solid var(--color-border);
-  color: var(--color-accent);
+  border-top: 1px solid var(--border-color);
+  color: var(--accent-light);
 }
 
-/* Tablet */
+.team-card-bottom svg {
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover .team-card-bottom svg {
+  transform: translate(3px, -3px);
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
 @media (max-width: 900px) {
   .teams-section {
     padding: 100px 5%;
@@ -169,7 +237,10 @@
   }
 }
 
-/* Mobile */
+/* ========================================
+   MOBILE
+======================================== */
+
 @media (max-width: 600px) {
   .teams-section {
     padding: 80px 6%;
@@ -184,7 +255,7 @@
   }
 
   .teams-heading > p {
-    font-size: 14px;
+    font-size: 13px;
   }
 
   .teams-grid {
@@ -206,12 +277,23 @@
   }
 
   .team-card-content > p {
-    font-size: 13px;
+    font-size: 12px;
+  }
+
+  .team-role {
+    font-size: 10px;
   }
 }
 
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
 @media (prefers-reduced-motion: reduce) {
-  .team-card {
+  .team-card,
+  .team-card-icon,
+  .team-role,
+  .team-card-bottom svg {
     transition: none;
   }
 }

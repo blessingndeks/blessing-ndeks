@@ -26,16 +26,18 @@
 
 .tech-type-heading > span,
 .tech-type-footer > span {
+  color: var(--color-accent-light);
+  font-family: var(--font-body);
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.14em;
-  color: var(--color-muted);
 }
 
 .tech-type-heading > p {
   max-width: 350px;
   margin: 0;
   color: var(--color-muted);
+  font-family: var(--font-body);
   font-size: 13px;
   line-height: 1.8;
 }
@@ -65,7 +67,7 @@
   width: fit-content;
   font-family: var(--font-heading);
   font-size: clamp(2.8rem, 7.5vw, 7rem);
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.05;
   letter-spacing: -0.075em;
   text-transform: uppercase;
@@ -78,7 +80,7 @@
 }
 
 .tech-type-row:hover span {
-  color: var(--color-accent);
+  color: var(--color-accent-light);
   letter-spacing: -0.045em;
   transform: scale(1.02);
 }
@@ -90,12 +92,12 @@
 .tech-type-row.row-right span {
   margin-left: 0;
   color: transparent;
-  -webkit-text-stroke: 1px var(--color-muted);
+  -webkit-text-stroke: 1px var(--color-accent-light);
 }
 
 .tech-type-row.row-right:hover span {
-  color: var(--color-accent);
-  -webkit-text-stroke-color: var(--color-accent);
+  color: var(--color-accent-light);
+  -webkit-text-stroke-color: var(--color-accent-light);
 }
 
 /* SECTION FOOTER */

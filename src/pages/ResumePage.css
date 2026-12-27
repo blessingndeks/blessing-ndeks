@@ -28,9 +28,11 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 20px;
   padding-bottom: 22px;
   border-bottom: 1px solid var(--border-color);
   color: var(--text-secondary);
+  font-family: var(--font-body);
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 1.8px;
@@ -46,14 +48,15 @@
 
 .resume-heading-row h1 {
   margin: 0;
+  font-family: var(--font-heading);
   font-size: clamp(90px, 15vw, 190px);
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.095em;
-  line-height: 0.8;
+  line-height: 0.85;
 }
 
 .resume-heading-row h1 span {
-  color: var(--accent);
+  color: var(--accent-light);
 }
 
 .resume-download {
@@ -64,9 +67,11 @@
   padding: 14px 20px;
   border: 1px solid var(--border-color);
   border-radius: 50px;
+  background: transparent;
   color: var(--text-primary);
+  font-family: var(--font-body);
   font-size: 12px;
-  font-weight: 500;
+  font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
   transition:
@@ -83,10 +88,17 @@
   transform: translateY(-3px);
 }
 
+.resume-download:focus-visible,
+.resume-bottom a:focus-visible {
+  outline: 2px solid var(--accent-light);
+  outline-offset: 5px;
+}
+
 .resume-intro {
   max-width: 650px;
   margin: 55px 0 0;
   color: var(--text-secondary);
+  font-family: var(--font-body);
   font-size: clamp(16px, 1.5vw, 19px);
   line-height: 1.9;
 }
@@ -107,7 +119,7 @@
   border-top: 1px solid var(--border-color);
 }
 
-/* Section headings */
+/* SECTION HEADINGS */
 
 .resume-section-heading {
   display: flex;
@@ -117,23 +129,25 @@
 
 .resume-section-heading span {
   padding-top: 7px;
-  color: var(--accent);
+  color: var(--accent-light);
+  font-family: var(--font-body);
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 1px;
 }
 
 .resume-section-heading h2 {
   max-width: 260px;
   margin: 0;
+  font-family: var(--font-heading);
   font-size: clamp(28px, 3vw, 42px);
   font-weight: 600;
-  letter-spacing: -2px;
-  line-height: 1.1;
+  letter-spacing: -1.8px;
+  line-height: 1.15;
 }
 
 /* ========================================
-   EXPERIENCE AND EDUCATION ENTRIES
+   EXPERIENCE AND EDUCATION
 ======================================== */
 
 .resume-entries {
@@ -148,6 +162,7 @@
   gap: 25px;
   padding: 30px 0;
   border-bottom: 1px solid var(--border-color);
+  transition: border-color 0.3s ease;
 }
 
 .resume-entry:first-child {
@@ -162,12 +177,13 @@
 .resume-entry-period,
 .resume-entry-location {
   color: var(--text-secondary);
+  font-family: var(--font-body);
   font-size: 12px;
   line-height: 1.7;
 }
 
 .resume-entry-period {
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .resume-entry-location {
@@ -180,6 +196,7 @@
 
 .resume-entry-main h3 {
   margin: 0 0 9px;
+  font-family: var(--font-heading);
   font-size: clamp(17px, 1.6vw, 21px);
   font-weight: 600;
   letter-spacing: -0.5px;
@@ -188,17 +205,18 @@
 }
 
 .resume-entry:hover .resume-entry-main h3 {
-  color: var(--accent);
+  color: var(--accent-light);
 }
 
 .resume-entry-company {
   margin: 0;
   color: var(--text-secondary);
+  font-family: var(--font-body);
   font-size: 13px;
   line-height: 1.7;
 }
 
-/* Experience responsibilities */
+/* EXPERIENCE RESPONSIBILITIES */
 
 .resume-responsibilities {
   display: flex;
@@ -206,17 +224,19 @@
   gap: 11px;
   margin: 22px 0 0;
   padding-left: 17px;
+  list-style: disc;
   color: var(--text-secondary);
 }
 
 .resume-responsibilities li {
   padding-left: 4px;
+  font-family: var(--font-body);
   font-size: 13px;
   line-height: 1.8;
 }
 
 .resume-responsibilities li::marker {
-  color: var(--accent);
+  color: var(--accent-light);
 }
 
 /* ========================================
@@ -240,7 +260,9 @@
   padding: 9px 13px;
   border: 1px solid var(--border-color);
   border-radius: 30px;
+  background: transparent;
   color: var(--text-secondary);
+  font-family: var(--font-body);
   font-size: 11px;
   line-height: 1.4;
   transition:
@@ -251,9 +273,9 @@
 }
 
 .resume-skill-list span:hover {
-  border-color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 8%, transparent);
-  color: var(--accent);
+  border-color: var(--accent-light);
+  background: color-mix(in srgb, var(--accent-light) 10%, transparent);
+  color: var(--text-primary);
   transform: translateY(-2px);
 }
 
@@ -276,8 +298,9 @@
 .resume-bottom p {
   margin: 0;
   color: var(--text-secondary);
+  font-family: var(--font-body);
   font-size: 10px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 1.8px;
 }
 
@@ -286,6 +309,7 @@
   align-items: center;
   gap: 12px;
   color: var(--text-primary);
+  font-family: var(--font-heading);
   font-size: clamp(21px, 3vw, 32px);
   font-weight: 600;
   text-decoration: none;
@@ -296,7 +320,7 @@
 
 .resume-bottom a:hover {
   gap: 20px;
-  color: var(--accent);
+  color: var(--accent-light);
 }
 
 /* ========================================
@@ -386,7 +410,7 @@
   }
 
   .resume-entry-period {
-    color: var(--accent);
+    color: var(--accent-light);
     font-size: 11px;
   }
 
@@ -452,5 +476,18 @@
 
   .resume-section-heading h2 {
     font-size: 27px;
+  }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .resume-download,
+  .resume-entry-main h3,
+  .resume-skill-list span,
+  .resume-bottom a {
+    transition: none;
   }
 }
